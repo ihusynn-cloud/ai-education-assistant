@@ -130,7 +130,7 @@ if st.button("Generate Quiz"):
             """
 
             response = client.models.generate_content(
-                model="gemini-helium"",
+                model="gemini-helium",
                 contents=quiz_prompt
             )
 

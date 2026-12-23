@@ -91,7 +91,7 @@ if question:
                 """
 
                 response = client.models.generate_content(
-                    model="gemini-3.8-flash",
+                    model="gemini-helium",
                     contents=prompt
                 )
 
@@ -130,7 +130,7 @@ if st.button("Generate Quiz"):
             """
 
             response = client.models.generate_content(
-                model="gemini-3.8-flash",
+                model="gemini-helium"",
                 contents=quiz_prompt
             )
 
